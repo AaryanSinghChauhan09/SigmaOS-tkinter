@@ -13,3 +13,12 @@ Tkinter Python GUI toolkit integration for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+```sh
+sigmaos-tkinter info                        runtime/binding detection
+sigmaos-tkinter env                         environment exports
+sigmaos-tkinter run <script.py> [args...]   run a script with the runtime
+sigmaos-tkinter check <module>              check a Python module import
+```

@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-tkinter"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS Tkinter Python GUI toolkit integration"
+
+[lib]
+name = "sigmaos_tkinter"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-tkinter"
+path = "src/main.rs"
