@@ -61,4 +61,48 @@ mod tests {
             assert!(line.contains('='));
         }
     }
+
+    #[test]
+    fn test_render_env_empty() {
+        // Arrange
+        let rt = TkinterRuntime::default();
+
+        // Act
+        let out = rt.render_env();
+
+        // Assert
+        assert!(out.is_empty());
+    }
+
+    #[test]
+    fn test_runtime_present_false() {
+        // Arrange
+        let rt = TkinterRuntime { runtime_present: false, bindings: vec!["tkinter".into()] };
+
+        // Act & Assert
+        assert!(!rt.is_usable());
+    }
+
+    #[test]
+    fn test_multiple_bindings() {
+        // Arrange
+        let rt = TkinterRuntime {
+            runtime_present: true,
+            bindings: vec!["tkinter".into(), "tkinter.ttk".into()],
+        };
+
+        // Act & Assert
+        assert!(rt.is_usable());
+        assert_eq!(rt.bindings.len(), 2);
+    }
+
+    #[test]
+    fn test_default_runtime() {
+        // Arrange / Act
+        let rt = TkinterRuntime::default();
+
+        // Assert
+        assert!(!rt.runtime_present);
+        assert!(rt.bindings.is_empty());
+    }
 }
