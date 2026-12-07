@@ -18,8 +18,7 @@ impl TkinterRuntime {
 
     /// Environment exports for SigmaOS sessions.
     pub fn env_exports(&self) -> Vec<(String, String)> {
-        let out = Vec::new();
-        out
+        Vec::new()
     }
 
     /// Render exports as KEY=VALUE lines.
