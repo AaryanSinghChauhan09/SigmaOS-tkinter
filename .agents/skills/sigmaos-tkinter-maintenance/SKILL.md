@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tkinter-maintenance
-description: Maintain SigmaOS-tkinter (system): Tkinter Python GUI toolkit integration
+description: "Maintain SigmaOS-tkinter (system): Tkinter Python GUI toolkit integration"
 ---
 
 # SigmaOS-tkinter Maintenance & Parity Skill
