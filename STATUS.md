@@ -9,7 +9,7 @@
 - **Component Metadata:** Name `SigmaOS-tkinter` · Version `0.1.0` · Kind `-tkinter` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
 - **Test Evidence:** cargo test --offline
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 - **Codebase Footprint:** 3 source file(s), 292 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
