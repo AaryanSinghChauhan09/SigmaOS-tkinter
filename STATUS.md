@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Tkinter Python GUI toolkit integration
+- **Description:** Primary interpreter/launcher present
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tkinter` · Version `0.1.0` · Kind `-tkinter` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

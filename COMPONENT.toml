@@ -3,7 +3,7 @@ name = "SigmaOS-tkinter"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Tkinter Python GUI toolkit integration"
+description = "Primary interpreter/launcher present"
 
 [contract]
 provides = ["tkinter"]
