@@ -3,7 +3,7 @@ name = "sigmaos-tkinter"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS Tkinter Python GUI toolkit integration"
+description = "Primary interpreter/launcher present"
 
 [lib]
 name = "sigmaos_tkinter"
