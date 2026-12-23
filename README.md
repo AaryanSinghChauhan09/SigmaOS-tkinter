@@ -23,6 +23,15 @@ sigmaos-tkinter run <script.py> [args...]   run a script with the runtime
 sigmaos-tkinter check <module>              check a Python module import
 ```
 
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
 ## See Also
 
 - [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
